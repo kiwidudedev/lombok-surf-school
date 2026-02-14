@@ -18,7 +18,7 @@ function cx(...classes: Array<string | undefined | false>) {
 
 export default function NavBar({ activeItem = "home" }: NavBarProps) {
   return (
-    <nav className="absolute left-4 right-4 top-4 z-20 md:left-10 md:right-10 md:top-6">
+    <nav className="absolute left-4 right-4 top-[calc(env(safe-area-inset-top)+0.75rem)] z-20 md:left-10 md:right-10 md:top-6">
       <div className="flex items-center justify-between gap-4">
         <ul className="flex flex-1 items-center gap-x-4 overflow-x-auto whitespace-nowrap pr-1 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden sm:gap-x-6">
           {navItems.map((item) => {

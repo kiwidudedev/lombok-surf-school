@@ -18,7 +18,7 @@ function PinIcon() {
 
 export default function ContactHero() {
   return (
-    <section className="relative min-h-[100dvh] w-full overflow-hidden">
+    <section className="relative min-h-[100svh] w-full overflow-hidden supports-[height:100dvh]:min-h-[100dvh]">
       <Image
         src="/ContactHero.svg"
         alt="Lombok Surf School contact background"
@@ -33,7 +33,7 @@ export default function ContactHero() {
 
       <NavBar activeItem="contact us" />
 
-      <div className="absolute inset-x-4 top-24 z-20 pb-24 md:inset-x-10 md:top-[18%] md:pb-28">
+      <div className="absolute inset-x-4 top-20 z-20 pb-24 md:inset-x-10 md:top-[18%] md:pb-28">
         <div className="mx-auto flex w-full max-w-[1320px] flex-col gap-8 md:flex-row md:items-start md:justify-between">
           <div className="md:max-w-[540px]">
             <Pill
@@ -120,7 +120,7 @@ export default function ContactHero() {
         </div>
       </div>
 
-      <div className="absolute bottom-[calc(0.5rem+env(safe-area-inset-bottom))] left-1/2 z-20 flex -translate-x-1/2 items-center gap-3 sm:bottom-8 sm:left-5 sm:translate-x-0 md:bottom-10 md:left-10">
+      <div className="absolute bottom-[calc(0.5rem+env(safe-area-inset-bottom))] left-1/2 z-20 hidden -translate-x-1/2 -translate-y-[5px] items-center gap-3 sm:bottom-8 sm:left-5 sm:translate-x-0 md:bottom-10 md:left-10 md:flex md:translate-y-0">
         <IconButton icon="facebook" label="Facebook" />
         <IconButton icon="instagram" label="Instagram" />
         <IconButton icon="youtube" label="YouTube" />

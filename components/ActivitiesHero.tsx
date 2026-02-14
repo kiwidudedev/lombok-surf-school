@@ -18,7 +18,7 @@ function PinIcon() {
 
 export default function ActivitiesHero() {
   return (
-    <section className="relative min-h-[100dvh] w-full overflow-hidden">
+    <section className="relative min-h-[100svh] w-full overflow-hidden supports-[height:100dvh]:min-h-[100dvh]">
       <Image
         src="/activities-hero.svg"
         alt="Lombok Surf School activities background"
@@ -33,7 +33,7 @@ export default function ActivitiesHero() {
 
       <NavBar activeItem="activities" />
 
-      <div className="absolute left-4 right-4 top-24 z-20 md:left-10 md:right-auto md:top-[20%] md:max-w-[680px]">
+      <div className="absolute left-4 right-4 top-20 z-20 md:left-10 md:right-auto md:top-[20%] md:max-w-[680px]">
         <Pill
           as="div"
           variant="dark"
@@ -75,7 +75,7 @@ export default function ActivitiesHero() {
         </div>
       </div>
 
-      <div className="absolute bottom-[calc(0.5rem+env(safe-area-inset-bottom))] left-1/2 z-20 flex -translate-x-1/2 items-center gap-3 sm:bottom-8 sm:left-5 sm:translate-x-0 md:bottom-10 md:left-10 md:translate-x-[1210px]">
+      <div className="absolute bottom-[calc(0.5rem+env(safe-area-inset-bottom))] left-1/2 z-20 flex -translate-x-1/2 -translate-y-[5px] items-center gap-3 sm:bottom-8 sm:left-5 sm:translate-x-0 md:bottom-10 md:left-10 md:translate-x-[1210px] md:translate-y-0">
         <IconButton icon="facebook" label="Facebook" />
         <IconButton icon="instagram" label="Instagram" />
         <IconButton icon="youtube" label="YouTube" />

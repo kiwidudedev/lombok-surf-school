@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bebas_Neue, Inter } from "next/font/google";
 import "./globals.css";
 
@@ -18,6 +18,12 @@ const bebas = Bebas_Neue({
 export const metadata: Metadata = {
   title: "Lombok Surf School",
   description: "Lombok Surf School hero landing page"
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover"
 };
 
 export default function RootLayout({

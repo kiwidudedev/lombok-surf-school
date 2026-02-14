@@ -19,7 +19,7 @@ function PinIcon() {
 
 export default function AboutHero() {
   return (
-    <section className="relative min-h-[100dvh] w-full overflow-hidden">
+    <section className="relative min-h-[100svh] w-full overflow-hidden supports-[height:100dvh]:min-h-[100dvh]">
       <Image
         src="/about-hero.svg"
         alt="Lombok Surf School about background"
@@ -34,7 +34,7 @@ export default function AboutHero() {
 
       <NavBar activeItem="about us" />
 
-      <div className="absolute left-4 right-4 top-24 z-20 md:left-10 md:right-auto md:top-[20%] md:max-w-[620px]">
+      <div className="absolute left-4 right-4 top-20 z-20 md:left-10 md:right-auto md:top-[20%] md:max-w-[620px]">
         <Pill
           as="div"
           variant="dark"
@@ -56,7 +56,7 @@ export default function AboutHero() {
         </p>
       </div>
 
-      <div className="absolute bottom-[calc(1.25rem+env(safe-area-inset-bottom))] left-1/2 z-20 flex w-[calc(100%-2rem)] -translate-x-1/2 flex-col items-center gap-2.5 md:bottom-10 md:left-auto md:right-10 md:w-auto md:translate-x-0 md:items-end">
+      <div className="absolute bottom-[calc(1.25rem+env(safe-area-inset-bottom))] left-1/2 z-20 flex w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-[50px] flex-col items-center gap-2.5 md:bottom-10 md:left-auto md:right-10 md:w-auto md:translate-x-0 md:translate-y-0 md:items-end">
         <div className="flex flex-wrap justify-center gap-2.5 md:justify-end">
           <Link href="/pricing-plan" className="inline-flex">
             <Pill
@@ -79,7 +79,7 @@ export default function AboutHero() {
         </div>
       </div>
 
-      <div className="absolute bottom-[calc(0.5rem+env(safe-area-inset-bottom))] left-1/2 z-20 flex -translate-x-1/2 items-center gap-3 sm:bottom-8 sm:left-5 sm:translate-x-0 md:bottom-10 md:left-10">
+      <div className="absolute bottom-[calc(0.5rem+env(safe-area-inset-bottom))] left-1/2 z-20 flex -translate-x-1/2 -translate-y-[5px] items-center gap-3 sm:bottom-8 sm:left-5 sm:translate-x-0 md:bottom-10 md:left-10 md:translate-y-0">
         <IconButton icon="facebook" label="Facebook" />
         <IconButton icon="instagram" label="Instagram" />
         <IconButton icon="youtube" label="YouTube" />
